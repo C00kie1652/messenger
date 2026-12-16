@@ -137,4 +137,7 @@ main {
     .navigate {
         width: 70%;
     }
+    .little-navigate {
+        width: 64%;
+    }
 }

@@ -1,0 +1,164 @@
+.right {
+    background-image: url(../../image/cat.jpg);
+}
+.left {
+    background-image: url(../../image/nowkie.jpg);
+}
+.message {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 20px;
+    background-color: #28A0A0;
+    border: 2px solid #28A0A0;
+    border-radius: 32px;
+    box-shadow: 0 0 25px rgb(72 160 160 / 50%);
+    font-size: 16px;
+    width: 70%;
+}
+.new-mess {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: #28A0A0F2;
+    border: 2px solid #28A0A0;
+    border-radius: 32px;
+    box-shadow: 0 0 25px rgb(72 160 160 / 50%);
+    font-size: 16px;
+    width: 70%;
+}
+.new-mess_up-panel {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1vh
+}
+.new-mess_down-panel {
+    display: flex;
+    justify-content: space-between;
+}
+.functionls {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5vw;
+}
+.media {
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    background-image: url(../../image/clip.svg);
+    background-size: cover;
+    transition: transform 0.3s ease-in-out;
+}
+.media:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/clip-black.svg);
+}
+.insert-code {
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    background-image: url(../../image/code.svg);
+    background-size: cover;
+    transition: transform 0.3s ease-in-out;
+}
+.insert-code:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/code-black.svg);
+}
+.ava {
+    height: 40px;
+    aspect-ratio: 1 / 1;
+    border-radius: 32px;
+}
+.text {
+    word-wrap: break-word;
+    max-width: 90%;
+    margin-top: 10px;
+}
+.text:empty::before {
+    content: attr(data-placeholder);
+    color: #303030;
+    pointer-events: none;
+  }
+.send {
+    font-size: 14px;
+    font-family: 'EuropaNuovaBold', Arial, sans-serif;
+    padding: 10px;
+    background-color: #DA8036;
+    color: #482000;
+    border: none;
+    border-radius: 32px;
+}
+.send:hover {
+    background-color: #B25100;
+}
+.send:active {
+    background-color: #743400;
+}   
+.main-text {
+    word-wrap: break-word;
+    max-width: 90%;
+}
+.message_up-panel {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1vh;
+}
+.message_down-panel {
+    display: flex;
+    align-items: center;
+    gap: 0.5vw;
+}
+.like {
+    background-image: url(../../image/heart.svg);
+    background-size: cover;
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.3s ease-in-out;
+}
+.like:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/heart-pink.svg);
+}
+.comment {
+    background-image: url(../../image/comment.svg);
+    background-size: cover;
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.3s ease-in-out;
+}
+.comment:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/comment-black.svg);
+}
+.repost {
+    background-image: url(../../image/repost.svg);
+    background-size: cover;
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.3s ease-in-out;
+}
+.repost:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/repost-yellow.svg);
+}
+
+@keyframes line-go-right {
+    from {
+        top: -20vh;
+    }
+    to {
+        top: 95vh
+    }
+}
+@keyframes line-go-left {
+    from {
+        bottom: -20vh;
+    }
+    to {
+        bottom: 95vh
+    }
+}

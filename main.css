@@ -1,0 +1,140 @@
+@font-face {
+  font-family: 'EuropaNuovaBold';
+  src: url('fonts/EuropaNuovaBold.woff2') format('woff2'),
+       url('fonts/EuropaNuovaBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+    margin: 0px;
+    font-family: 'EuropaNuovaBold', Arial, sans-serif;
+}
+a {
+    text-decoration: none;
+}
+body {
+    background-color: #004242;
+}
+main {
+    display: flex;
+    justify-content: center;
+}
+.anim {
+    width: 24%;
+    height: 100%;
+    position: fixed;
+    
+}
+.fon {
+    background-color: #00000080;
+    height: 100%;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+.anim-obj {
+    position: absolute;
+    left: 1vw;
+    right: 1vw;
+    z-index: 1;
+    aspect-ratio: 2 / 1;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+}
+.right {
+    background-size: cover;
+    animation: line-go-right;
+    animation-duration: 42s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear
+}
+.left {
+    background-size: cover;
+    animation: line-go-left;
+    animation-duration: 28s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.top-navigate {
+    display: flex;
+    width: 90%;
+    height: 100%;
+    justify-content: space-around;
+}
+.bottom-navigate {
+    display: flex;
+    width: 90%;
+    height: 100%;
+    justify-content: space-around;
+}
+.empty {
+    width: 100%;
+    height: 6vh;
+}
+.navigate {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #006C6CE2;
+    height: 5vh;
+    width: 40%;
+    border: 0.5vh solid #006C6C;
+    padding: 0.6vh 0.5vh;
+    backdrop-filter: blur(8px);
+}
+.categ {
+    background-color: none;
+    height: 100%;
+    width: 32%;
+    font-size: 2vh;
+    border-radius: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white
+}
+.categ:hover {
+    background-color: #30AFAF;
+}
+.true-cat {
+    background-color: #DA8036;
+    color: #482000;
+}
+.true-cat:hover {
+    background-color: #B25100;
+}
+.all-scroll {
+    background-color: #004242;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 2vh;
+    width: 50%;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+    padding: 0 1vw;
+    min-height: 100vh;
+}
+@media (max-width: 1400px) {
+    .all-scroll {
+        width: 100%;
+    }
+    .anim {
+        width: 0%;
+        height: 0%;
+        position: none;
+    }
+    .left {
+        animation: none;
+    }
+    .right{
+        animation: none;
+    }
+    .navigate {
+        width: 70%;
+    }
+}

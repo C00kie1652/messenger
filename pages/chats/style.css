@@ -1,0 +1,33 @@
+.right {
+    background-image: url(../../image/cat.jpg);
+}
+.left {
+    background-image: url(../../image/nowkie.jpg);
+}
+.ava {
+    height: 40px;
+    aspect-ratio: 1 / 1;
+    border-radius: 32px;
+    background-size: cover;
+}
+.little-navigate {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+@keyframes line-go-right {
+    from {
+        top: -20vh;
+    }
+    to {
+        top: 95vh
+    }
+}
+@keyframes line-go-left {
+    from {
+        bottom: -20vh;
+    }
+    to {
+        bottom: 95vh
+    }
+}

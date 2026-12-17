@@ -48,7 +48,8 @@ main {
     animation-duration: 42s;
     animation-direction: alternate;
     animation-iteration-count: infinite;
-    animation-timing-function: linear
+    animation-timing-function: linear;
+    background-image: url(image/cat.jpg);
 }
 .left {
     background-size: cover;
@@ -57,6 +58,7 @@ main {
     animation-direction: alternate;
     animation-iteration-count: infinite;
     animation-timing-function: linear;
+    background-image: url(image/nowkie.jpg);
 }
 .top-navigate {
     display: flex;
@@ -139,5 +141,21 @@ main {
     }
     .little-navigate {
         width: 64%;
+    }
+}
+@keyframes line-go-right {
+    from {
+        top: -20vh;
+    }
+    to {
+        top: 95vh
+    }
+}
+@keyframes line-go-left {
+    from {
+        bottom: -20vh;
+    }
+    to {
+        bottom: 95vh
     }
 }

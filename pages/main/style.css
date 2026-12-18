@@ -85,12 +85,14 @@
     color: #482000;
     border: none;
     border-radius: 32px;
+    transition: transform 0.1s ease-in-out;
 }
 .send:hover {
     background-color: #B25100;
 }
 .send:active {
     background-color: #743400;
+    transform: scale(1.1);
 }   
 .main-text {
     word-wrap: break-word;

@@ -97,10 +97,14 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white
+    color: white;
+    transition: transform 0.1s ease-in-out;
 }
 .categ:hover {
     background-color: #30AFAF;
+}
+.categ:active {
+    transform: scale(1.1);
 }
 .true-cat {
     background-color: #DA8036;

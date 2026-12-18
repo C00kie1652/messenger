@@ -126,7 +126,6 @@
 }
 .comment:hover {
     transform: scale(1.2);
-    background-image: url(../../image/comment-black.svg);
 }
 .repost {
     background-image: url(../../image/repost.svg);

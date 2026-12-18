@@ -17,33 +17,43 @@
     top: 8vh;
     color: white;
     font-size: 2vh;
-    padding: 0.2vh 0;
+    padding: 0.2vh 0.2vw;
 }
 .little-cat {
     padding: 0.5vh 2vw;
     border-radius: 100vh;
+    transition: transform 0.1s ease-in-out;
 }
 .little-cat:hover {
     background-color: #30AFAF;
+}
+.little-cat:active {
+    transform: scale(1.1);
 }
 .add-cat {
     height: 2.5vh;
     padding: 0.5vh 1vw;
     aspect-ratio: 1 / 1;
     border-radius: 100vh;
+    transition: transform 0.1s ease-in-out;
 }
 .add-cat:hover {
     background-color: #30AFAF;
+}
+.add-cat:active {
+    transform: scale(1.1);
 }
 .chat {
     background-color: #28A0A0;
     display: flex;
     flex-direction: row;
     width: 90%;
-    padding: 0.5vw;
+    padding: 0.3vw;
     border-radius: 100vh;
     box-shadow: 0 0 25px rgb(72 160 160 / 50%);
     color: black;
+    justify-content: space-between;
+    border: 0.1vw solid #239191;
 }
 .from-smb {
     display: flex;
@@ -77,16 +87,17 @@
     height: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: flex-start;
     align-items: center;
     font-size: 14px;
-    margin-right: 12px;
+    min-width: 50px;
+    min-height: 9vh;
+    margin-right: 5px;
 }
 .count {
     padding: 0.4vw;
     background-color: white;
     border-radius: 100vh;
-    min-width: 1vw;
     display: flex;
     justify-content: center;
     align-items: center;

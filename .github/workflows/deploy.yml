@@ -24,13 +24,27 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Create root redirect to main page
+        run: |
+          cat << 'EOF' > index.html
+          <!doctype html>
+          <html>
+            <head>
+              <meta charset="utf-8" />
+              <meta http-equiv="refresh" content="0; url=./pages/main/" />
+              <script>location.replace("./pages/main/");</script>
+            </head>
+            <body></body>
+          </html>
+          EOF
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './pages/main' # <-- укажите вашу папку с index.html
+          path: '.'
 
       - name: Deploy to GitHub Pages
         id: deployment

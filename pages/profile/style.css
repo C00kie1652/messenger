@@ -1,0 +1,277 @@
+.big-profile {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.profile {
+    display: grid;
+    grid-template-columns: 9% 19% 72%;
+    grid-template-rows: 47% 19% 19% 15%;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    border-radius: 4vh;
+    box-shadow: 0 0 25px rgb(72 160 160 / 50%);
+}
+.info {
+    width: 100%;
+    display: flex;
+    gap: 10%;
+}
+.description {
+    width: 45%;
+    display: flex;
+    padding: 20px;
+    background-color: #28A0A0;
+    border-radius: 32px;
+    box-shadow: 0 0 25px rgb(72 160 160 / 50%);
+    font-size: 20px;
+}
+.info-subs {
+    display: flex;
+    width: 45%;
+    padding: 20px;
+    font-size: 20px;
+    background-color: #28A0A0;
+    border-radius: 32px;
+    box-shadow: 0 0 25px rgb(72 160 160 / 50%);
+    flex-direction: column;
+    gap: 10px;
+}
+.oboi {
+    grid-column: 1 / 4;
+    grid-row: 1 / 3;
+    background-image: url(images/image.bmp);
+    background-size: cover;
+    z-index: 2;
+    border-radius: 4vh;
+    border: 0.6vh solid #28A0A0;
+}
+.fon-profile {
+    grid-column: 1 / 4;
+    grid-row: 2 / 5;
+    background-color: #28A0A0;
+    z-index: 1;
+    border-bottom-left-radius: 4vh;
+    border-bottom-right-radius: 4vh;
+}
+.ava1 {
+    grid-column: 2 / 3;
+    grid-row: 2 / 4;
+    background-image: url(images/cookie.png);
+    background-size: cover;
+    z-index: 10;
+    border-radius: 100vh;
+    border: 0.6vh solid #28A0A0;
+}
+.taps {
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.instr {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.secure {
+    background-image: url(images/secure.svg);
+    background-size: cover;
+    height: 32px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.2s ease-in-out;
+}
+.secure:hover {
+    transform: scale(1.2);
+    background-image: url(images/secure-white.svg);
+}
+.settings {
+    background-image: url(images/settings.svg);
+    background-size: cover;
+    height: 32px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.2s ease-in-out;
+}
+.settings:hover {
+    transform: scale(1.2);
+    background-image: url(images/settings-white.svg);
+}
+.nick {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+    z-index: 2;
+    font-size: 3vh;
+    padding-left: 4%;
+    display: flex;
+    align-items: flex-start;
+}
+.profile-navigation {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #006C6CE2;
+    padding: 0.2vh 0.2vw;
+    color: white;
+    border-radius: 100vh;
+    height: 4vh;
+}
+.profile-cat {
+    padding: 0.5vh 2vw;
+    border-radius: 100vh;
+    transition: transform 0.1s ease-in-out;
+    color: white;
+}
+.profile-cat:hover {
+    background-color: #30AFAF;
+}
+.profile-cat:active {
+    transform: scale(1.1);
+}
+.message {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 20px;
+    background-color: #28A0A0;
+    border: 2px solid #28A0A0;
+    border-radius: 32px;
+    box-shadow: 0 0 25px rgb(72 160 160 / 50%);
+    font-size: 16px;
+    width: 70%;
+}
+.new-mess {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: #28A0A0F2;
+    border: 2px solid #28A0A0;
+    border-radius: 32px;
+    box-shadow: 0 0 25px rgb(72 160 160 / 50%);
+    font-size: 16px;
+    width: 70%;
+}
+.new-mess_up-panel {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1vh
+}
+.new-mess_down-panel {
+    display: flex;
+    justify-content: space-between;
+}
+.functionls {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5vw;
+}
+.media {
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    background-image: url(../../image/clip.svg);
+    background-size: cover;
+    transition: transform 0.3s ease-in-out;
+}
+.media:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/clip-black.svg);
+}
+.insert-code {
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    background-image: url(../../image/code.svg);
+    background-size: cover;
+    transition: transform 0.3s ease-in-out;
+}
+.insert-code:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/code-black.svg);
+}
+.ava {
+    height: 40px;
+    aspect-ratio: 1 / 1;
+    border-radius: 32px;
+    background-size: cover;
+}
+.text {
+    word-wrap: break-word;
+    max-width: 90%;
+    margin-top: 10px;
+}
+.text:empty::before {
+    content: attr(data-placeholder);
+    color: #303030;
+    pointer-events: none;
+  }
+.send {
+    font-size: 14px;
+    font-family: 'EuropaNuovaBold', Arial, sans-serif;
+    padding: 10px;
+    background-color: #DA8036;
+    color: #482000;
+    border: none;
+    border-radius: 32px;
+    transition: transform 0.1s ease-in-out;
+}
+.send:hover {
+    background-color: #B25100;
+}
+.send:active {
+    background-color: #743400;
+    transform: scale(1.1);
+}   
+.main-text {
+    word-wrap: break-word;
+    max-width: 90%;
+}
+.message_up-panel {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1vh;
+}
+.message_down-panel {
+    display: flex;
+    align-items: center;
+    gap: 0.5vw;
+}
+.like {
+    background-image: url(../../image/heart.svg);
+    background-size: cover;
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.3s ease-in-out;
+}
+.like:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/heart-pink.svg);
+}
+.comment {
+    background-image: url(../../image/comment.svg);
+    background-size: cover;
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.3s ease-in-out;
+}
+.comment:hover {
+    transform: scale(1.2);
+}
+.repost {
+    background-image: url(../../image/repost.svg);
+    background-size: cover;
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.3s ease-in-out;
+}
+.repost:hover {
+    transform: scale(1.2);
+    background-image: url(../../image/repost-yellow.svg);
+}

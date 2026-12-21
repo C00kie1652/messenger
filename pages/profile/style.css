@@ -175,24 +175,24 @@
 .media {
     height: 25px;
     aspect-ratio: 1 / 1;
-    background-image: url(../../image/clip.svg);
+    background-image: url(../../image/clip-black.svg);
     background-size: cover;
     transition: transform 0.3s ease-in-out;
 }
 .media:hover {
     transform: scale(1.2);
-    background-image: url(../../image/clip-black.svg);
+    background-image: url(../../image/clip.svg);
 }
 .insert-code {
     height: 25px;
     aspect-ratio: 1 / 1;
-    background-image: url(../../image/code.svg);
+    background-image: url(../../image/code-black.svg);
     background-size: cover;
     transition: transform 0.3s ease-in-out;
 }
 .insert-code:hover {
     transform: scale(1.2);
-    background-image: url(../../image/code-black.svg);
+    background-image: url(../../image/code.svg);
 }
 .ava {
     height: 40px;
@@ -254,7 +254,7 @@
     background-image: url(../../image/heart-pink.svg);
 }
 .comment {
-    background-image: url(../../image/comment.svg);
+    background-image: url(../../image/comment-black.svg);
     background-size: cover;
     height: 25px;
     aspect-ratio: 1 / 1;
@@ -262,6 +262,7 @@
 }
 .comment:hover {
     transform: scale(1.2);
+    background-image: url(../../image/comment.svg);
 }
 .repost {
     background-image: url(../../image/repost.svg);
@@ -273,4 +274,25 @@
 .repost:hover {
     transform: scale(1.2);
     background-image: url(../../image/repost-yellow.svg);
+}
+.copy{
+    background-image: url(images/copy.svg);
+    background-size: cover;
+    height: 20px;
+    aspect-ratio: 1 / 1;
+    transition: transform 1s ease-in-out;
+}
+.copy:hover {
+    transform: scale(1.1);
+    background-image: url(images/copy-white.svg);
+    transition: transform 0.2s ease-in; 
+}
+.copy:active {
+    background-image: url(images/check.svg);
+    transition: transform 0.2s ease-in; 
+}
+.user-name {
+    display: flex;
+    gap: 10px;
+    align-items: center;
 }

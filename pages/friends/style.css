@@ -70,7 +70,7 @@
     background-image: url(../../image/heart-pink.svg);
 }
 .comment {
-    background-image: url(../../image/comment.svg);
+    background-image: url(../../image/comment-black.svg);
     background-size: cover;
     height: 25px;
     aspect-ratio: 1 / 1;
@@ -78,6 +78,7 @@
 }
 .comment:hover {
     transform: scale(1.2);
+    background-image: url(../../image/comment.svg);
 }
 .repost {
     background-image: url(../../image/repost.svg);

@@ -24,9 +24,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Create root redirect to main page
+      - name: Prepare site folder
         run: |
-          cat << 'EOF' > index.html
+          mkdir -p _site
+          cp -r fonts image pages main.css _site/
+          cat << 'EOF' > _site/index.html
           <!doctype html>
           <html>
             <head>
@@ -42,9 +44,12 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
-          path: '.'
+          path: '_site'
+
+      - name: Wait for artifact indexing
+        run: sleep 5
 
       - name: Deploy to GitHub Pages
         id: deployment

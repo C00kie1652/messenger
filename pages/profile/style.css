@@ -115,10 +115,9 @@
     justify-content: space-around;
     align-items: center;
     background-color: #006C6CE2;
-    padding: 0.2vh 0.2vw;
+    padding: 0.6vh 0.2vw;
     color: white;
     border-radius: 100vh;
-    height: 4vh;
 }
 .profile-cat {
     padding: 0.5vh 2vw;
